@@ -1,6 +1,6 @@
 cask "padlink" do
-  version "1.0.0"
-  sha256 "4e7ad54e2afeb909a1946861f1e000c99d4fde612775650938ad78dd86a937d3"
+  version "1.1.0"
+  sha256 "649250bdb63108fa8ceff6059132056a4b6723ef536a873013d4df37f38da9a1"
 
   url "https://github.com/enescangull/padlink/releases/download/v#{version}/PadLink-macOS.zip"
   name "PadLink"
